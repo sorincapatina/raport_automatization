@@ -1,0 +1,22 @@
+{
+    "info": {
+        "numar": "5",
+        "tema": "Moştenirea multiplă. Clase virtuale",
+        "scop": " Studierea regulilor de determinare a moştenirii multiple;  Studierea avantajelor şi neajunsurilor moştenirii multiple;  Probleme legate de utilizarea moştenirii multiple;  Studierea rezolvării problemelor;"
+    },
+    "variants": {
+        "1": "a) Să se creeze, o ierarhie de moştenire: student, colaborator - practicant.\nb) Să se creeze, o ierarhie de moştenire: om - student, colaborator - practicant.",
+        "2": "a) Să se creeze, o ierarhie de moştenire: mamifere, reptile – ornitorinc.\nb) Să se creeze, o ierarhie de moştenire: animale - mamifere, reptile – ornitorinc.",
+        "3": "a) Să se creeze, o ierarhie de moştenire: televizor, dispozitiv digital – monitor.\nb) Să se creeze, o ierarhie de moştenire: dispozitiv electric - televizor, dispozitiv digital –\nmonitor.",
+        "4": "a) Să se creeze, o ierarhie de moştenire: stilou, creion – condei de ardezie.\nb) Să se creeze, o ierarhie de moştenire: rechizite de birou - stilou, creion – condei de ardezie.",
+        "5": "a) Să se creeze, o ierarhie de moştenire: barca cu motor, motocicleta – motocicleta de apa.\nb) Să se creeze, o ierarhie de moştenire: transport – barca cu motor, motocicletă – motocicleta\nde apa.",
+        "6": "a) Să se creeze, o ierarhie de moştenire: divan, pat – divan-pat.\nb) Să se creeze, o ierarhie de moştenire: mobilă - divan, pat – divan - pat.",
+        "7": "a) Să se creeze, o ierarhie de moştenire: transport aerian, transport de pasageri – lainer Boing",
+        "747": "b) Să se creeze, o ierarhie de moştenire: transport - transport aerian, transport de pasageri -\nlainer Boing 747",
+        "8": "a) Să se creeze, o ierarhie de moştenire: undiţă, telescop – undiţă telescopică.\nb) Să se creeze, o ierarhie de moştenire: obiect - undiţă, telescop – undiţă telescopică.",
+        "9": "a) Să se creeze, o ierarhie de moştenire: hârtie, valori – acţiuni.\nb) Să se creeze, o ierarhie de moştenire: obiect - hârtie, valori – acţiuni.",
+        "10": "a) Să se creeze, o ierarhie de moştenire: vehicul, camion – maşina de teren.\nb) Să se creeze, o ierarhie de moştenire: automobil - vehicul, camion – maşină de teren.",
+        "11": "a) Să se creeze, o ierarhie de moştenire: carte, caiet – caiet de notiţe.\nb) Să se creeze, o ierarhie de moştenire: hârtie - carte, caiet – caiet de notiţe.",
+        "12": "a) Să se creeze, o ierarhie de moştenire: avion, corabie – elicopter de apă.\nb) Să se creeze, o ierarhie de moştenire: transport - elicopter, corabie - elicopter de apa."
+    }
+}

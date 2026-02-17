@@ -1,0 +1,12 @@
+{
+    "student": {
+        "student_name": "Sorin Captina",
+        "professor_name": "Moraru Vasile",
+        "group": "SD-241",
+        "subject": "Metode Numerice",
+        "chapters": [
+            "Prima metodă",
+            "A doua metodă"
+        ]
+    }
+}
